@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "1.7.2",
+      "versionCode": 42,
+      "addedIso": "2026-12-06",
+      "notes": {
+        "id": "- Coretan kini menampilkan warna apa adanya di tema gelap, termasuk foto yang ditempel. Coretan baru di tema gelap memakai latar gelap dengan tinta putih.\n- Memperbaiki aplikasi yang tertutup sendiri saat membuka coretan berukuran besar.\n- Memperbaiki aplikasi yang tertutup sendiri di daftar Catatan pada sebagian ponsel.\n- Pembaruan komponen aplikasi di balik layar.",
+        "en": "- Drawings now show your colors exactly as chosen in dark theme, including pasted photos. New drawings in dark theme use a dark background with white ink.\n- Fixed the app closing unexpectedly when opening a large drawing.\n- Fixed the app closing unexpectedly in the Notes list on some phones.\n- Behind-the-scenes updates to app components."
+      }
+    },
+    {
       "version": "1.7.1",
       "versionCode": 41,
       "addedIso": "2026-11-23",
