@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "1.8.0",
+      "versionCode": 43,
+      "addedIso": "2026-12-08",
+      "notes": {
+        "id": "Baru di Morvyn 1.8.0:\n• Catatan kini bisa ditampilkan sebagai kisi atau daftar.\n• Pindai dokumen menanyakan nama dokumen dan kategori sebelum disimpan.\n• Coretan ikut tema: kanvas putih di tema terang, gelap di tema gelap, dan warna gelap tampil lebih cerah.\n• Notifikasi tak lagi menumpuk dan hilang sendiri bila sudah tak berlaku.\n• Kabar baru saat cadangan gagal atau Google Calendar terputus, plus pengingat kebiasaan malam dan cuaca pagi (opsional, di Pengaturan).",
+        "en": "New in Morvyn 1.8.0:\n• Notes can now be shown as a grid or a list.\n• Document scan asks for a document name and category before saving.\n• Sketches follow the theme: a white canvas in light mode, a dark one in dark mode, and dark colors appear brighter.\n• Notifications no longer pile up and clear themselves once they no longer apply.\n• New alerts when a backup fails or Google Calendar disconnects, plus optional evening habit and morning weather reminders (in Settings)."
+      }
+    },
+    {
       "version": "1.7.2",
       "versionCode": 42,
       "addedIso": "2026-12-06",
