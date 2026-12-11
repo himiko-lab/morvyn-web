@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "1.9.0",
+      "versionCode": 45,
+      "addedIso": "2026-12-11",
+      "notes": {
+        "id": "Yang baru di Morvyn 1.9.0:\n• Rumus sebaris di Catatan: tulis rumus di tengah kalimat lewat tombol fx (pilih Sebaris), ketuk rumusnya untuk mengubah atau menghapus. Rumus ikut tampil di kartu catatan, ekspor PDF dan Markdown, serta dibacakan TalkBack.\n• Pembaca Markdown kini menampilkan rumus $...$.\n• Rumus yang terlalu lebar otomatis dikecilkan agar muat di layar.\n• Tombol Kembali dari menu mana pun kini menuju Beranda, lalu bertanya sebelum keluar.\n• Perbaikan dan peningkatan kinerja.",
+        "en": "What's new in Morvyn 1.9.0:\n• Inline formulas in Notes: write math mid-sentence with the fx button (choose Inline), then tap a formula to edit or delete it. Formulas show on note cards, in PDF and Markdown exports, and are read aloud by TalkBack.\n• The Markdown reader now renders $...$ formulas.\n• Formulas that are too wide shrink to fit the screen.\n• Back from any menu now goes to Home first, then asks before exiting.\n• Fixes and performance improvements."
+      }
+    },
+    {
       "version": "1.8.0",
       "versionCode": 43,
       "addedIso": "2026-12-08",
