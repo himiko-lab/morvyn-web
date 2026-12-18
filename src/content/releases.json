@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "1.10.0",
+      "versionCode": 46,
+      "addedIso": "2026-12-18",
+      "notes": {
+        "id": "Yang baru di Morvyn 1.10.0:\n• Tutorial pengenalan menu untuk pengguna baru. Bisa dilewati kapan saja dan diulang lewat Pengaturan > Ulangi tutorial.\n• Memilih teks di Catatan lebih stabil: pilihan tak lagi buyar saat pegangan diseret ulang, dan ketuk di luar menutupnya dengan rapi.\n• Menu salin/potong di Catatan kini berupa pil mengambang, sama seperti di pembaca PDF.\n• Ikon profil kosong kini seragam di semua layar, dan foto akun Google tak lagi dipakai sebagai foto profil.",
+        "en": "What's new in Morvyn 1.10.0:\n• A short menu tour for new users. Skip it anytime, or replay it from Settings > Replay tutorial.\n• Selecting text in Notes is more stable: the selection no longer drops when you drag a handle again, and tapping outside closes it cleanly.\n• The copy/cut menu in Notes is now a floating pill, just like in the PDF reader.\n• The empty profile icon now looks the same on every screen, and your Google account photo is no longer used as your profile photo."
+      }
+    },
+    {
       "version": "1.9.0",
       "versionCode": 45,
       "addedIso": "2026-12-11",
